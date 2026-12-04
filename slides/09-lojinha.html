@@ -1,0 +1,27 @@
+<!-- @dsCard group="Slides" viewport="1280x720" name="Prêmios (lojinha)" subtitle="Cards brancos com selo de bumes e etiqueta" -->
+<!doctype html><html lang="pt-BR"><head><script src="../_runtime/open-from-disk.js" data-key="94bf7650-9aed-4072-b568-9f461d713412" data-libraries="react react-dom babel"></script><meta charset="utf-8"><title>Prêmios (lojinha)</title>
+<link rel="stylesheet" href="../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+<script src="slide-kit.js"></script>
+<script src="../components/card-loader.js"></script>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0d1238}#stage{width:1920px;height:1080px;transform-origin:top left}a{color:var(--ink-900)}a:hover{color:var(--exp-azul)}</style>
+</head><body><div id="root"><div id="stage"></div></div>
+<script type="text/babel" data-presets="react">
+(async () => {
+const DS = await loadDS(["../components/brand/ImageSlot.jsx","../components/brand/ExpedicaoLogo.jsx","../components/brand/SplLogo.jsx","../components/brand/PhaseSign.jsx","../components/brand/BumeToken.jsx","../components/brand/Illustration.jsx","../components/type/SlideTitle.jsx","../components/type/Eyebrow.jsx","../components/game/StepNumber.jsx","../components/game/BumesBadge.jsx","../components/game/Tag.jsx","../components/game/PrizeCard.jsx","../components/game/AmbassadorAvatar.jsx","../components/data/KpiStat.jsx","../components/data/BarChart.jsx","../components/data/DataTable.jsx","../components/layout/Slide.jsx"]);
+const { ImageSlot, ExpedicaoLogo, SplLogo, PhaseSign, BumeToken, Illustration, SlideTitle, Eyebrow, StepNumber, BumesBadge, Tag, PrizeCard, AmbassadorAvatar, KpiStat, BarChart, DataTable, Slide } = DS;
+const A = window.EXPEDICAO_ASSET_BASE;
+const abs = (s) => ({ position: 'absolute', ...s });
+ReactDOM.createRoot(document.getElementById('stage')).render(
+<Slide background="calmo">
+  <SlideTitle size="title-sm" lines={["Uma **lojinha**", "ainda **maior**"]} />
+  <div style={abs({ left: 90, right: 90, top: 300, display: 'flex', justifyContent: 'space-between' })}>
+    {[["Garrafa azul",30,null],["Caneca",35,"Novidade!"],["Camiseta",35,"Novo modelo!"],["Mochila",100,null],["Toalha",100,"Novidade!"]].map(([n, b, t]) => <PrizeCard key={n} width={300} name={n} bumes={b} tag={t || undefined} />)}
+  </div>
+</Slide>
+);
+fitStage();
+})();
+</script></body></html>

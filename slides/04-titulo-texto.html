@@ -1,0 +1,30 @@
+<!-- @dsCard group="Slides" viewport="1280x720" name="Título + texto" subtitle="Abertura de tema: título à esquerda, texto à direita, peixe nas ondas" -->
+<!doctype html><html lang="pt-BR"><head><script src="../_runtime/open-from-disk.js" data-key="94bf7650-9aed-4072-b568-9f461d713412" data-libraries="react react-dom babel"></script><meta charset="utf-8"><title>Título + texto</title>
+<link rel="stylesheet" href="../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+<script src="slide-kit.js"></script>
+<script src="../components/card-loader.js"></script>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0d1238}#stage{width:1920px;height:1080px;transform-origin:top left}a{color:var(--ink-900)}a:hover{color:var(--exp-azul)}</style>
+</head><body><div id="root"><div id="stage"></div></div>
+<script type="text/babel" data-presets="react">
+(async () => {
+const DS = await loadDS(["../components/brand/ImageSlot.jsx","../components/brand/ExpedicaoLogo.jsx","../components/brand/SplLogo.jsx","../components/brand/PhaseSign.jsx","../components/brand/BumeToken.jsx","../components/brand/Illustration.jsx","../components/type/SlideTitle.jsx","../components/type/Eyebrow.jsx","../components/game/StepNumber.jsx","../components/game/BumesBadge.jsx","../components/game/Tag.jsx","../components/game/PrizeCard.jsx","../components/game/AmbassadorAvatar.jsx","../components/data/KpiStat.jsx","../components/data/BarChart.jsx","../components/data/DataTable.jsx","../components/layout/Slide.jsx"]);
+const { ImageSlot, ExpedicaoLogo, SplLogo, PhaseSign, BumeToken, Illustration, SlideTitle, Eyebrow, StepNumber, BumesBadge, Tag, PrizeCard, AmbassadorAvatar, KpiStat, BarChart, DataTable, Slide } = DS;
+const A = window.EXPEDICAO_ASSET_BASE;
+const abs = (s) => ({ position: 'absolute', ...s });
+ReactDOM.createRoot(document.getElementById('stage')).render(
+<Slide background="ondas">
+  <SlideTitle lines={["**A grande**", "**expedição**"]} subtitle={<span style={{ color: '#fff' }}>Em 2026, você desbravou o desconhecido<br/>e viveu diversas emoções</span>} style={abs({ left: 240, top: 300 })} />
+  <div style={abs({ left: 1180, top: 330, width: 640, color: '#fff', fontSize: 28, lineHeight: 1.4, textWrap: 'pretty' })}>
+    <p style={{ margin: '0 0 28px' }}>Mochilas guardadas, bússolas no bolso e muitas histórias para contar.</p>
+    <p style={{ margin: '0 0 28px' }}><b style={{ color: 'var(--ink-900)' }}>A Grande Expedição SPL chegou ao topo.</b> E todo explorador sabe: <b style={{ color: 'var(--ink-900)' }}>o valor de uma jornada está no caminho percorrido.</b></p>
+    <p style={{ margin: 0 }}><b style={{ color: 'var(--ink-900)' }}>Vamos relembrar cada passo?</b></p>
+  </div>
+  <Illustration name="peixe" width={500} style={abs({ left: 300, top: 640 })} />
+</Slide>
+);
+fitStage();
+})();
+</script></body></html>

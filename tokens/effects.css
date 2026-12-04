@@ -1,0 +1,16 @@
+/* Raios, linhas, sombras, motion */
+:root {
+  --radius-card: 40px;      /* cards brancos da lojinha */
+  --radius-tag: 6px;        /* etiqueta NOVIDADE! */
+  --radius-pill: 999px;
+
+  --rule-width: 2px;        /* linhas brancas das tabelas */
+  --rule-on-ceu: var(--rule-width) solid var(--line-on-ceu);
+  --rule-meta: 3px dashed var(--data-meta);
+
+  --shadow-none: none;      /* o sistema é chapado: sem sombras em UI */
+  --blur-teaser: 28px;      /* cenário desfocado (trimestres futuros) */
+
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --dur-base: 400ms;
+}

@@ -1,0 +1,23 @@
+<!-- @dsCard group="Components" viewport="700x420" name="Slide (layout)" -->
+<!doctype html><html lang="pt-BR"><head><script src="../../_runtime/open-from-disk.js" data-key="94bf7650-9aed-4072-b568-9f461d713412" data-libraries="react react-dom babel"></script><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+<script src="../card-loader.js"></script>
+<style>html,body{margin:0}body{padding:16px;box-sizing:border-box;background:#fff;font-family:var(--font-sans);color:var(--ink-800)}a{color:var(--ink-900)}a:hover{color:var(--exp-azul)}.lbl{font:600 11px var(--font-data);color:var(--ink-900);margin-top:6px}</style>
+</head><body><div id="root"></div>
+<script type="text/babel" data-presets="react">
+(async () => {
+const { Slide, SlideTitle } = await loadDS(['../brand/ImageSlot.jsx','../layout/Slide.jsx','../type/SlideTitle.jsx','../game/BumesBadge.jsx']);
+const Mini = ({ label, ...p }) => <div><div style={{ width: 324, height: 182, overflow: 'hidden', borderRadius: 6 }}><div style={{ transform: 'scale(' + (324/1920) + ')', transformOrigin: 'top left' }}><Slide {...p} /></div></div><div className="lbl">{label}</div></div>;
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 324px)', gap: 14 }}>
+    <Mini label='background="ondas" badge="expedicao"' background="ondas"><SlideTitle lines={["Uma **dinâmica**", "ainda mais", "**eletrizante**"]} /></Mini>
+    <Mini label='background="liso" badge="spl"' background="liso" badge="spl"><SlideTitle lines={["**Indicadores**", "estratégicos"]} /></Mini>
+    <Mini label='background="cenario" phase={3}' background="cenario" phase={3} badge="none" />
+    <Mini label='background="desfocado" phase={2}' background="desfocado" phase={2} badge="none"><div style={{ height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><SlideTitle tone="white" size="title" lines={["**2º trimestre**"]} /></div></Mini>
+  </div>
+);
+})();
+</script></body></html>

@@ -1,0 +1,1 @@
+(function (s) { 'use strict'; if (location.protocol === 'file:' && s.fileKey === '94bf7650-9aed-4072-b568-9f461d713412') s.fileData = "Rótulo de contexto acima do título — fase, mês ou chamada curta.\n```jsx\n<Eyebrow>Fase 1</Eyebrow>\n<Eyebrow caps={false} bold>A expedição começou!</Eyebrow>\n```\n"; })(document.currentScript);

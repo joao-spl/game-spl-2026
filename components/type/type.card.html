@@ -1,0 +1,27 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Tipografia" -->
+<!doctype html><html lang="pt-BR"><head><script src="../../_runtime/open-from-disk.js" data-key="94bf7650-9aed-4072-b568-9f461d713412" data-libraries="react react-dom babel"></script><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+<script src="../card-loader.js"></script>
+<style>html,body{margin:0}body{padding:16px;box-sizing:border-box;background:var(--exp-ceu);font-family:var(--font-sans);color:var(--ink-800)}a{color:var(--ink-900)}a:hover{color:var(--exp-azul)}.lbl{font:600 11px var(--font-data);color:var(--ink-900);margin-top:6px}</style>
+</head><body><div id="root"></div>
+<script type="text/babel" data-presets="react">
+(async () => {
+const { SlideTitle, Eyebrow } = await loadDS(['../brand/ImageSlot.jsx','../type/SlideTitle.jsx','../type/Eyebrow.jsx','../brand/ExpedicaoLogo.jsx','../game/BumesBadge.jsx','../layout/Slide.jsx']);
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <div style={{ display: 'flex', gap: 28 }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 16, width: 330 }}>
+      <SlideTitle eyebrow="Fase 1" lines={["**A primeira**", "**travessia**"]} />
+      <SlideTitle size="title-sm" lines={["Uma **lojinha**", "ainda **maior**"]} />
+      <Eyebrow caps={false} bold>A expedição começou!</Eyebrow>
+    </div>
+    <div style={{ width: 600, transform: 'scale(.5)', transformOrigin: 'top left', display: 'flex', flexDirection: 'column', gap: 30 }}>
+      <SlideTitle size="section" lines={["Um olhar", "**em ‘25**"]} />
+      <SlideTitle size="mega" lines={["**Ações**"]} subtitle="janeiro/26" />
+    </div>
+  </div>
+);
+})();
+</script></body></html>

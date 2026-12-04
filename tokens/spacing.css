@@ -1,0 +1,21 @@
+/* Espaçamento, grid de slide */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 80px;
+  --space-10: 120px;
+  --space-11: 160px;
+
+  --slide-w: 1920px;
+  --slide-h: 1080px;
+  --slide-margin-x: 80px;   /* ~40pt no deck original */
+  --slide-margin-top: 72px;
+  --slide-gutter: 48px;
+  --slide-badge-w: 240px;   /* selo do game no canto sup. direito */
+}

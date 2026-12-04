@@ -1,0 +1,57 @@
+/* A Grande Expedição SPL — cores
+   Fonte: paleta amostrada das ilustrações oficiais + cores exatas do deck "Check-in 2026". */
+:root {
+  /* Paleta da expedição (ilustrações) */
+  --exp-marinho: #232864;
+  --exp-azul: #0F9BD8;
+  --exp-verde: #00B05B;
+  --exp-laranja: #F15D36;
+  --exp-rosa: #F05070;
+  --exp-branco: #FFFFFF;
+  --exp-ceu: #71B3E0;        /* fundo padrão dos slides */
+  --exp-noite: #021236;      /* marinho profundo (sombras granuladas) */
+
+  /* Tinta (texto) */
+  --ink-900: #00185C;        /* títulos */
+  --ink-800: #232B57;        /* texto corrido, tabelas */
+
+  /* SPL corporativo (capa institucional) */
+  --spl-ciano: #00B0F0;
+  --spl-marinho: #232B57;
+
+  /* Dados / gráficos */
+  --data-passado: #7F7F7F;   /* barras de anos anteriores */
+  --data-passado-claro: #B0B0B0;
+  --data-grade: #D9D9D9;
+  --data-atual: #232B57;     /* barra do ano corrente */
+  --data-meta: #E93F64;      /* meta / alvo (linha tracejada) */
+
+  /* Perspectivas do mapa estratégico (páginas corporativas) */
+  --persp-financeiro: #46257A;
+  --persp-mercado: #F18818;
+  --persp-imagem: #E93F64;
+  --persp-processos: #007C5F;
+  --persp-pessoas: #254295;
+
+  /* Fases (universos) — gradiente da placa + cor da haste */
+  --fase-1-de: #00B05B; --fase-1-para: #232864; --fase-1-haste: #F15D36; /* A Primeira Travessia */
+  --fase-2-de: #F15D36; --fase-2-para: #00B05B; --fase-2-haste: #232864; /* Zona de Descobertas */
+  --fase-3-de: #00B05B; --fase-3-para: #F05070; --fase-3-haste: #0F9BD8; /* Ponto de Virada */
+  --fase-4-de: #F05070; --fase-4-para: #0F9BD8; --fase-4-haste: #00B05B; /* No Topo da Jornada */
+
+  /* Semânticos */
+  --surface-slide: var(--exp-ceu);
+  --surface-corporativo: var(--spl-ciano);
+  --surface-card: var(--exp-branco);
+  --surface-box: #F2F2F2;    /* caixas do mapa estratégico (aprox.) */
+  --surface-escuro: var(--exp-marinho);
+  --text-title: var(--ink-900);
+  --text-body: var(--ink-800);
+  --text-on-dark: var(--exp-branco);
+  --text-muted: var(--ink-800);
+  --line-on-ceu: var(--exp-branco);
+  --accent-bumes: var(--exp-verde);
+  --accent-novidade: var(--exp-laranja);
+  --accent-step: var(--exp-marinho);
+  --accent-meta: var(--data-meta);
+}

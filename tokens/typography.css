@@ -1,0 +1,34 @@
+/* Tipografia — escala para slides 1920×1080 (deck original 960×540pt ×2) */
+:root {
+  --font-sans: 'Montserrat', 'Segoe UI', Arial, sans-serif;      /* todo texto vivo */
+  --font-data: 'Host Grotesk', 'Montserrat', Arial, sans-serif;  /* rótulos/valores de gráficos */
+  --font-display: 'Lilita One', 'Montserrat', sans-serif;        /* SUBSTITUTO do letreiro das placas/selos */
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 800;
+
+  --size-mega: 180px;       /* palavra-título gigante ("Ações") */
+  --size-section: 120px;    /* divisores de seção */
+  --size-title: 60px;       /* título de slide */
+  --size-title-sm: 40px;    /* título compacto ("Uma lojinha ainda maior") */
+  --size-lead: 32px;        /* frase de apoio */
+  --size-body: 24px;        /* texto corrido (mínimo em slide) */
+  --size-eyebrow: 24px;     /* "FASE 1" */
+  --size-kpi: 96px;         /* número de destaque */
+  --size-display-badge: 34px;
+
+  --leading-tight: 1.02;
+  --leading-title: 1.08;
+  --leading-snug: 1.25;
+  --leading-body: 1.4;
+
+  --tracking-title: -0.01em;
+  --tracking-caps: 0.04em;
+
+  /* Semânticos */
+  --type-title: var(--weight-bold) var(--size-title)/var(--leading-title) var(--font-sans);
+  --type-body: var(--weight-regular) var(--size-body)/var(--leading-body) var(--font-sans);
+}

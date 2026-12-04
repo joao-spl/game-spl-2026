@@ -1,0 +1,26 @@
+<!-- @dsCard group="Components" viewport="700x400" name="Dados" -->
+<!doctype html><html lang="pt-BR"><head><script src="../../_runtime/open-from-disk.js" data-key="94bf7650-9aed-4072-b568-9f461d713412" data-libraries="react react-dom babel"></script><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+<script src="../card-loader.js"></script>
+<style>html,body{margin:0}body{padding:16px;box-sizing:border-box;background:var(--exp-ceu);font-family:var(--font-sans);color:var(--ink-800)}a{color:var(--ink-900)}a:hover{color:var(--exp-azul)}.lbl{font:600 11px var(--font-data);color:var(--ink-900);margin-top:6px}</style>
+</head><body><div id="root"></div>
+<script type="text/babel" data-presets="react">
+(async () => {
+const { KpiStat, BarChart, DataTable } = await loadDS(['../brand/ImageSlot.jsx','../data/KpiStat.jsx','../data/BarChart.jsx','../data/DataTable.jsx','../type/SlideTitle.jsx','../game/BumesBadge.jsx','../layout/Slide.jsx']);
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+    <div style={{ display: 'flex', gap: 30, alignItems: 'flex-start' }}>
+      <div style={{ zoom: .55 }}><BarChart title="Vendas" height={220} target={{ value: 507 }} data={[{label:'2021',value:92},{label:'2022',value:176},{label:'2023',value:347},{label:'2024',value:373},{label:'2025',value:438}]} /></div>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+        <KpiStat label="VGV total" prefix="R$" value="752.470" size={60} />
+        <KpiStat label="Lucratividade" value="15,65" suffix="%" size={48} tone="white" />
+      </div>
+    </div>
+    <div style={{ zoom: .5, width: 1300 }}><DataTable columns={['Etapa','Desafio','Objetivo','Bumes']} widths={['24%','22%','30%','24%']} rows={[["Missão Escritório","Garrafa de expedição","Personalizar a sua garrafa até 31/jan","Participação: 10"],["Missão em grupo","--","--","--"],["Missão Operacional de Obra","DS: Começar seguro é começar bem","Participar da DS de jan/26","Participação: 5 bumes"]]} /></div>
+  </div>
+);
+})();
+</script></body></html>

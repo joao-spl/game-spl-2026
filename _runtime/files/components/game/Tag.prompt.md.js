@@ -1,0 +1,1 @@
+(function (s) { 'use strict'; if (location.protocol === 'file:' && s.fileKey === '94bf7650-9aed-4072-b568-9f461d713412') s.fileData = "Etiqueta de destaque — marca itens novos/alterados em prêmios, rituais e regras.\n```jsx\n<Tag>Novidade!</Tag>\n<Tag tone=\"rosa\">Mudança!</Tag>\n```\n- Sempre caixa alta + exclamação. Uma por item.\n"; })(document.currentScript);
